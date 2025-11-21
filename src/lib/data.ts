@@ -127,7 +127,6 @@ export const navLinks = [
     { href: "#home", label: "Home" },
     { href: "#experience", label: "Experience" },
     { href: "#community", label: "Community" },
-    { href: "#linkedin-post", label: "Featured Post"},
     { href: "#skills", label: "Skills" },
     { href: "#ai-suggester", label: "AI Suggester" },
 ];
