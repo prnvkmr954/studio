@@ -4,7 +4,7 @@ import { SectionWrapper } from '@/components/layout/section-wrapper';
 import { Linkedin } from 'lucide-react';
 
 export function LinkedInPostSection() {
-  const postUrl = "https://www.linkedin.com/embed/feed/update/urn:li:share:7397363472805822464";
+  const postUrl = "https://www.linkedin.com/embed/feed/update/urn:li:activity:7396166305302716416";
 
   return (
     <SectionWrapper id="linkedin-post" title="Featured Post" icon={Linkedin}>
