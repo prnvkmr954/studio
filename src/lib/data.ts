@@ -33,7 +33,7 @@ export const communityTalks = [
     links: [
       { type: "video", url: "#", icon: Video },
       { type: "slides", url: "#", icon: FileText },
-      { type: "linkedin", url: "#", icon: Linkedin },
+      { type: "linkedin", url: "https://www.linkedin.com/posts/geeksforgeeks-campus-body-gcet_gfgcb-geeksforgeeks-gcet-activity-7397363472805822464-CCqn?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAAn0jAcBqAMkXogooCBkfA5fMmoNoySxGag", icon: Linkedin },
     ],
     image: "talk1",
   },
