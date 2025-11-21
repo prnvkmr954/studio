@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { BrainCircuit, Briefcase, Code, Presentation, School, Trophy, BookOpen, Video, FileText, Link, Star, Users } from "lucide-react";
+import { BrainCircuit, Briefcase, Code, Presentation, School, Trophy, BookOpen, Video, FileText, Link, Star, Users, Linkedin } from "lucide-react";
 
 export const professionalExperience = [
   {
@@ -33,6 +33,7 @@ export const communityTalks = [
     links: [
       { type: "video", url: "#", icon: Video },
       { type: "slides", url: "#", icon: FileText },
+      { type: "linkedin", url: "#", icon: Linkedin },
     ],
     image: "talk1",
   },
