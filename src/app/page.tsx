@@ -5,6 +5,7 @@ import { Experience } from "@/components/sections/experience";
 import { Community } from "@/components/sections/community";
 import { Skills } from "@/components/sections/skills";
 import { AiSuggester } from "@/components/sections/ai-suggester";
+import { LinkedInPostSection } from "@/components/sections/linkedin-post";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
         <Hero />
         <Experience />
         <Community />
+        <LinkedInPostSection />
         <Skills />
         <AiSuggester />
       </main>

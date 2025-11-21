@@ -33,7 +33,6 @@ export const communityTalks = [
     links: [
       { type: "video", url: "#", icon: Video },
       { type: "slides", url: "#", icon: FileText },
-      { type: "linkedin", url: "https://www.linkedin.com/posts/geeksforgeeks-campus-body-gcet_gfgcb-geeksforgeeks-gcet-activity-7397363472805822464-CCqn?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAAn0jAcBqAMkXogooCBkfA5fMmoNoySxGag", icon: Linkedin },
     ],
     image: "talk1",
   },
@@ -128,6 +127,7 @@ export const navLinks = [
     { href: "#home", label: "Home" },
     { href: "#experience", label: "Experience" },
     { href: "#community", label: "Community" },
+    { href: "#linkedin-post", label: "Featured Post"},
     { href: "#skills", label: "Skills" },
     { href: "#ai-suggester", label: "AI Suggester" },
 ];
