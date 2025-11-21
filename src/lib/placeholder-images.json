@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A professional and modern office background.",
+      "imageUrl": "https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc2MzcyMTM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional background"
+    },
+    {
+      "id": "pranav-kumar",
+      "description": "A professional portrait of Pranav Kumar Verma.",
+      "imageUrl": "https://images.unsplash.com/photo-1607990283143-e81e7a2c9349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM2NTE5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "talk1",
+      "description": "A person giving a talk on a stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1582192730841-2a682d7375f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb25mZXJlbmNlJTIwc3RhZ2V8ZW58MHx8fHwxNzYzNzIxMzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conference stage"
+    },
+    {
+      "id": "talk2",
+      "description": "A person giving a talk on a stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691736493-aa6d22c0f8a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJlc2VudGF0aW9uJTIwc2NyZWVufGVufDB8fHx8MTc2MzY1NDQwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "presentation screen"
+    },
+    {
+      "id": "hackathon1",
+      "description": "A group of people collaborating at a hackathon.",
+      "imageUrl": "https://images.unsplash.com/photo-1563461660947-507ef49e9c47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYWNrYXRob24lMjBjb2xsYWJvcmF0aW5nfGVufDB8fHx8MTc2MzcyMTM5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hackathon collaborating"
+    },
+    {
+      "id": "hackathon2",
+      "description": "A mentor helping a team at a hackathon.",
+      "imageUrl": "https://images.unsplash.com/photo-1571573750055-39cfc5545c23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2RpbmclMjBtZW50b3Jpbmd8ZW58MHx8fHwxNzYzNzIxMzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding mentoring"
+    },
+    {
+      "id": "hackathon3",
+      "description": "An audience at a tech event.",
+      "imageUrl": "https://images.unsplash.com/photo-1758939558639-7b826540047c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWNoJTIwYXVkaWVuY2V8ZW58MHx8fHwxNzYzNzIxMzk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech audience"
+    },
+    {
+      "id": "workshop1",
+      "description": "A workshop with people coding on laptops.",
+      "imageUrl": "https://images.unsplash.com/photo-1581092334247-44dd684e3c82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2RpbmclMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NjM3MTI4NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding workshop"
+    },
+    {
+      "id": "workshop2",
+      "description": "A person explaining code on a screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1753998943619-b9cd910887e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2MzY3NDM4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    }
+  ]
 }
